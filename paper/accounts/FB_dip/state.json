@@ -2,22 +2,22 @@
  "strategy": "FB_dip",
  "init_cash": 100000.0,
  "start_date": "2026-09-29",
- "last_date": "2026-12-01",
+ "last_date": "2026-12-02",
  "cash": 109676.26761850003,
  "etf_value": 0.0,
  "positions": {},
  "pending": {
-  "signal_date": "2026-12-01",
+  "signal_date": "2026-12-02",
   "kind": "fb",
   "cands": [],
   "K": 2,
   "slot": 54838.133809250015
  },
- "bench_cum": 0.8457540392460479,
+ "bench_cum": 0.8575268927884618,
  "execution_version": 2,
  "execution_start": "2026-10-09",
  "data_quality": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "pool_count": 1000,
   "unknown_status": 0,
   "eligible_buys": 1000
