@@ -2,12 +2,12 @@
  "strategy": "K_top3",
  "init_cash": 100000.0,
  "start_date": "2026-09-29",
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "cash": 100000.0,
  "etf_value": 0.0,
  "positions": {},
  "pending": {
-  "signal_date": "2026-12-29",
+  "signal_date": "2026-12-30",
   "kind": "conc",
   "sell": [],
   "why": {},
@@ -17,26 +17,26 @@
     "inst": "SZ000048"
    },
    {
-    "inst": "SH600325"
+    "inst": "SH603248"
    },
    {
     "inst": "SH688661"
    },
    {
-    "inst": "SH603248"
+    "inst": "SH603629"
    },
    {
-    "inst": "SH603629"
+    "inst": "SH603950"
    }
   ],
   "slot": 33333.333333333336,
   "k": 3
  },
- "bench_cum": 0.8100269709380074,
+ "bench_cum": 0.8026094558048543,
  "execution_version": 2,
  "execution_start": "2026-10-09",
  "data_quality": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "pool_count": 1000,
   "unknown_status": 0,
   "eligible_buys": 999
