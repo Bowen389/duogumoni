@@ -2,47 +2,47 @@
  "strategy": "FB_dip",
  "init_cash": 100000.0,
  "start_date": "2026-09-29",
- "last_date": "2026-12-30",
+ "last_date": "2026-12-31",
  "cash": 104789.47966875002,
  "etf_value": 0.0,
  "positions": {},
  "pending": {
-  "signal_date": "2026-12-30",
+  "signal_date": "2026-12-31",
   "kind": "fb",
   "cands": [
    {
-    "inst": "SH601068",
-    "lo": 3.65,
-    "hi": 3.85,
-    "ref": 3.93
+    "inst": "SH603039",
+    "lo": 33.45,
+    "hi": 35.25,
+    "ref": 35.97
    },
    {
-    "inst": "SH603876",
-    "lo": 11.41,
-    "hi": 12.02,
-    "ref": 12.27
+    "inst": "SH603063",
+    "lo": 16.64,
+    "hi": 17.53,
+    "ref": 17.89
    },
    {
-    "inst": "SZ002221",
-    "lo": 2.74,
-    "hi": 2.89,
-    "ref": 2.95
+    "inst": "SZ002292",
+    "lo": 8.29,
+    "hi": 8.73,
+    "ref": 8.91
    },
    {
-    "inst": "SZ002378",
-    "lo": 15.53,
-    "hi": 16.37,
-    "ref": 16.7
+    "inst": "SZ002827",
+    "lo": 47.44,
+    "hi": 49.99,
+    "ref": 51.01
    }
   ],
   "K": 2,
   "slot": 52394.73983437501
  },
- "bench_cum": 0.8026094558048543,
+ "bench_cum": 0.8201215878898699,
  "execution_version": 2,
  "execution_start": "2026-10-09",
  "data_quality": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "pool_count": 1000,
   "unknown_status": 0,
   "eligible_buys": 999
